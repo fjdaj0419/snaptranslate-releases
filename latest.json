@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-18T11:35:00Z",
+  "stable": null,
+  "prerelease": {
+    "tag_name": "v1.0.0-build5",
+    "version": "1.0.0",
+    "build": "5",
+    "name": "译界 SnapTranslate 1.0.0 Build 5（候选测试包）",
+    "html_url": "https://github.com/fjdaj0419/snaptranslate-releases/releases/tag/v1.0.0-build5",
+    "download_url": "https://github.com/fjdaj0419/snaptranslate-releases/releases/download/v1.0.0-build5/SnapTranslate-1.0.0-build5-arm64.dmg",
+    "sha256": "7bf43eacaf62a86a5cc105b151f3018c856a1f4fcee5047f9350401408ad52a7",
+    "byte_size": 4381636,
+    "minimum_os_version": "15.0",
+    "prerelease": true,
+    "notes": "修复流式翻译中途断流误报完成的问题，保留部分译文并提示中断重试。"
+  }
+}
