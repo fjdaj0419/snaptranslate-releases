@@ -212,7 +212,7 @@
   <header>
     <div class="nav">
       <div class="brand">
-        译界 SnapTranslate <span class="badge">v1.0.0 Build 6 预览</span>
+        译界 SnapTranslate <span class="badge">v1.0.0 Build 6 正式版</span>
       </div>
       <nav class="nav-links" aria-label="页面导航">
         <a href="#download">下载</a>
@@ -237,10 +237,10 @@
 
       <div class="download-box">
         <div class="btn-row">
-          <a class="btn-primary" href="https://github.com/fjdaj0419/snaptranslate-releases/releases/download/v1.0.0-build6/SnapTranslate-1.0.0-build6-arm64.dmg">
+          <a class="btn-primary" href="https://github.com/fjdaj0419/snaptranslate-releases/releases/download/v1.0.0/SnapTranslate-1.0.0-build6-arm64.dmg">
             下载 SnapTranslate 1.0.0 (Apple Silicon DMG)
           </a>
-          <a class="btn-secondary" href="https://github.com/fjdaj0419/snaptranslate-releases/releases/download/v1.0.0-build6/SnapTranslate-1.0.0-build6-arm64.dmg.sha256">
+          <a class="btn-secondary" href="https://github.com/fjdaj0419/snaptranslate-releases/releases/download/v1.0.0/SnapTranslate-1.0.0-build6-arm64.dmg.sha256">
             下载 .sha256 校验文件
           </a>
           <button class="btn-secondary" type="button" id="copy-hash-btn">复制 SHA-256</button>
@@ -251,13 +251,13 @@
           <div class="meta-item"><strong>版本与构建号</strong>1.0.0（Build 6）</div>
           <div class="meta-item"><strong>支持机型</strong>Apple Silicon（M 系列 Mac，arm64）</div>
           <div class="meta-item"><strong>系统要求</strong>macOS 15.0 及以上</div>
-          <div class="meta-item"><strong>文件大小</strong>3,443,454 字节（约 3.28 MiB）</div>
+          <div class="meta-item"><strong>文件大小</strong>4,222,364 字节（约 4.03 MiB）</div>
           <div class="meta-item"><strong>签名方式</strong>本地签名（SnapTranslate Dev，未公证）</div>
           <div class="meta-item"><strong>更新日期</strong>2026-12-20</div>
         </div>
 
         <div class="hash-box" id="sha256-value">
-          SHA-256: e308e46c43f9bc4cd29ec04fbbefb653b9d40f470dc50ff1e9e40b1bfca16fb3
+          SHA-256: a93b71fb5d445303550dbc39274ee5ecb42696dafd9d9f8a1a899fc945c0b256
         </div>
         <pre><code>shasum -a 256 SnapTranslate-1.0.0-build6-arm64.dmg</code></pre>
 
@@ -364,14 +364,14 @@ defaults delete com.snaptranslate.app</code></pre>
     </section>
 
     <footer>
-      译界 SnapTranslate · 1.0.0 Build 6 预览页 · <a href="#feedback">问题反馈</a>
+      译界 SnapTranslate · 1.0.0 Build 6 正式发布页 · <a href="#feedback">问题反馈</a>
     </footer>
   </main>
 
   <script>
     (function () {
       var btn = document.getElementById("copy-hash-btn");
-      var hash = "e308e46c43f9bc4cd29ec04fbbefb653b9d40f470dc50ff1e9e40b1bfca16fb3";
+      var hash = "a93b71fb5d445303550dbc39274ee5ecb42696dafd9d9f8a1a899fc945c0b256";
       if (btn && navigator.clipboard) {
         btn.addEventListener("click", function () {
           navigator.clipboard.writeText(hash).then(function () {
