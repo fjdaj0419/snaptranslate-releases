@@ -212,7 +212,7 @@
   <header>
     <div class="nav">
       <div class="brand">
-        译界 SnapTranslate <span class="badge">v1.0.0 Build 6 正式版</span>
+        译界 SnapTranslate <span class="badge">v1.0.1 Build 7 正式版</span>
       </div>
       <nav class="nav-links" aria-label="页面导航">
         <a href="#download">下载</a>
@@ -237,10 +237,10 @@
 
       <div class="download-box">
         <div class="btn-row">
-          <a class="btn-primary" href="https://github.com/fjdaj0419/snaptranslate-releases/releases/download/v1.0.0/SnapTranslate-1.0.0-build6-arm64.dmg">
-            下载 SnapTranslate 1.0.0 (Apple Silicon DMG)
+          <a class="btn-primary" href="https://github.com/fjdaj0419/snaptranslate-releases/releases/download/v1.0.1/SnapTranslate-1.0.1-build7-arm64.dmg">
+            下载 SnapTranslate 1.0.1 (Apple Silicon DMG)
           </a>
-          <a class="btn-secondary" href="https://github.com/fjdaj0419/snaptranslate-releases/releases/download/v1.0.0/SnapTranslate-1.0.0-build6-arm64.dmg.sha256">
+          <a class="btn-secondary" href="https://github.com/fjdaj0419/snaptranslate-releases/releases/download/v1.0.1/SnapTranslate-1.0.1-build7-arm64.dmg.sha256">
             下载 .sha256 校验文件
           </a>
           <button class="btn-secondary" type="button" id="copy-hash-btn">复制 SHA-256</button>
@@ -248,18 +248,18 @@
         </div>
 
         <div class="meta-grid">
-          <div class="meta-item"><strong>版本与构建号</strong>1.0.0（Build 6）</div>
+          <div class="meta-item"><strong>版本与构建号</strong>1.0.1（Build 7）</div>
           <div class="meta-item"><strong>支持机型</strong>Apple Silicon（M 系列 Mac，arm64）</div>
           <div class="meta-item"><strong>系统要求</strong>macOS 15.0 及以上</div>
-          <div class="meta-item"><strong>文件大小</strong>4,222,364 字节（约 4.03 MiB）</div>
+          <div class="meta-item"><strong>文件大小</strong>4,898,185 字节（约 4.67 MiB）</div>
           <div class="meta-item"><strong>签名方式</strong>本地签名（SnapTranslate Dev，未公证）</div>
           <div class="meta-item"><strong>更新日期</strong>2026-12-20</div>
         </div>
 
         <div class="hash-box" id="sha256-value">
-          SHA-256: a93b71fb5d445303550dbc39274ee5ecb42696dafd9d9f8a1a899fc945c0b256
+          SHA-256: 1e8412c1f2e8fd8a5eb115c836933d1ea4d31a44f85db9e315072ecb6571b8e3
         </div>
-        <pre><code>shasum -a 256 SnapTranslate-1.0.0-build6-arm64.dmg</code></pre>
+        <pre><code>shasum -a 256 SnapTranslate-1.0.1-build7-arm64.dmg</code></pre>
 
         <div class="notice-warn" role="note">
           <strong>未公证与首次打开提示：</strong>该版本使用本地签名（<code>SnapTranslate Dev</code>），未经 Apple 公证，首次打开可能被 macOS Gatekeeper 拦截。受企业或学校管理的 Mac 可能限制安装。安装前请核对上方 SHA-256；若校验值不符、提示文件损坏或含恶意软件，请立即停止安装并向我们反馈。
@@ -270,7 +270,7 @@
     <section id="install">
       <h2>安装、首次打开与授权指引</h2>
       <ol>
-        <li><strong>下载并核对校验值</strong>：通过浏览器下载 <code>SnapTranslate-1.0.0-build6-arm64.dmg</code>，在“终端”运行上方 <code>shasum -a 256</code> 命令，确认输出与页面公布值完全一致。</li>
+        <li><strong>下载并核对校验值</strong>：通过浏览器下载 <code>SnapTranslate-1.0.1-build7-arm64.dmg</code>，在“终端”运行上方 <code>shasum -a 256</code> 命令，确认输出与页面公布值完全一致。</li>
         <li><strong>拖拽安装</strong>：双击打开 DMG 磁盘映像，将 <code>SnapTranslate.app</code> 拖入 <code>Applications</code>（应用程序）文件夹，随后推出磁盘映像。</li>
         <li><strong>首次打开（未公证放行）</strong>：在“应用程序”中首次打开译界时，若 macOS 提示“无法验证开发者”，请先确认下载来源与 SHA-256 无误，再打开“系统设置 → 隐私与安全性”，在底部找到拦截记录并点击“仍要打开”。
           <div class="placeholder"><strong>实测截图（待补）</strong>：待任务 15 在未信任本地证书的 macOS 15 / 26 独立 Mac 上截取实际系统弹窗与放行界面。</div>
@@ -280,7 +280,7 @@
           <ul>
             <li><strong>Apple 离线翻译</strong>：打开“系统设置 → 通用 → 语言与地区 → 翻译语言”，下载所需离线语言包。</li>
             <li><strong>本机模型（Ollama / MLX）</strong>：在应用“AI 模型”设置中配置本机回环地址（如 <code>http://127.0.0.1:11434/v1</code>）。</li>
-            <li><strong>云端翻译服务</strong>：远程地址必须使用 <code>HTTPS</code>；向非本机回环地址发送文字、截图、词典查询或语义对齐前，应用均会显示服务名、地址和数据类型并请求确认。</li>
+            <li><strong>云端翻译服务</strong>：远程地址必须使用 <code>HTTPS</code>；首次向非本机回环地址发送文字、截图、词典查询或语义对齐前，应用会显示服务名、地址和数据类型并请求确认；同意后按服务地址记住，可在设置中重新要求确认。</li>
           </ul>
         </li>
       </ol>
@@ -303,7 +303,7 @@
 
       <h3 id="feedback" style="scroll-margin-top: 8rem">4. 如何反馈问题？</h3>
       <p>你可以<a href="https://github.com/fjdaj0419/snaptranslate-releases/issues">查看已有反馈</a>，或登录 GitHub <a href="https://github.com/fjdaj0419/snaptranslate-releases/issues/new?template=feedback.yml">提交问题与建议</a>。反馈内容公开可见，请隐去 API 密钥、个人信息、翻译原文和截图中的敏感内容。</p>
-      <pre>译界版本与构建号：1.0.0 Build 6
+      <pre>译界版本与构建号：1.0.1 Build 7
 macOS 版本和芯片型号：
 操作步骤：
 实际结果：
@@ -319,13 +319,13 @@ macOS 版本和芯片型号：
 
       <h3>翻译和数据接收方</h3>
       <ul>
-        <li>Apple 离线翻译及系统词典由设备上的 Apple 功能处理；本机 Ollama / MLX 使用你配置的服务地址。地址为回环地址时，请求发给本机服务；标记为“本地”的其他地址仍是对应的远程接收方。“仅用离线”模式下，本地模型只使用回环地址。</li>
+        <li>Apple 离线翻译及系统词典由设备上的 Apple 功能处理；本机 Ollama / MLX 使用你配置的服务地址。地址为回环地址时，请求发给本机服务；局域网或标记为“本地”的其他地址仍是对应的远程接收方。“仅用离线”模式下，本地模型只使用本机回环或局域网地址。</li>
         <li>云端文字翻译向你选定的服务发送识别或输入的文字、翻译指令、语言及模型等参数。智能模式下，Apple 离线翻译不可用时可能切换到云端。</li>
-        <li>视觉直译发送框选区域的截图和指令，不发送 OCR 原文。截图会编码为 JPEG，尺寸较大时会缩小。截图发送前需确认，包括发送给本机视觉服务时。</li>
+        <li>视觉直译发送框选区域的截图和指令，不发送 OCR 原文。截图会编码为 JPEG，尺寸较大时会缩小。首次向某个服务地址发送内容前需确认，包括向本机视觉服务发送截图时。点击“发送”后，应用会按服务配置保存对该地址的同意，之后向同一地址发送不再重复弹出确认框；更改 Base URL、删除该服务配置或在设置中点击“重新要求确认”后，会再次弹出确认框。</li>
         <li>AI 词典解释会发送查询词和所在语境句；语义对齐可能发送选中文字、原句和对应译文。重新翻译同样使用当前选定的服务。</li>
-        <li>非本机回环地址发送这些内容前，应用会显示服务名称、地址和数据类型；取消后该次内容不发送。连接测试会向所选服务发送固定的测试文字“hi”、模型参数和填写的 API Key。更改服务地址会暂停使用原密钥，新地址需要重新输入密钥。</li>
+        <li>首次向非本机回环地址（包括局域网地址）发送这些内容时，应用会显示服务名称、地址和数据类型；若使用局域网明文 HTTP，还会提示共享网络下的风险。取消后该次内容不发送，也不会保存同意。连接测试会向所选服务发送固定的测试文字“hi”、模型参数和填写的 API Key。更改服务地址会暂停使用原密钥，新地址需要重新输入密钥。</li>
       </ul>
-      <p>服务方如何处理、保存或删除收到的数据，由该服务方的条款和设置决定。请在发送前检查接收方及其隐私政策；本应用无法控制第三方的保存期限。远程模型接口要求 HTTPS，本机回环地址可使用 HTTP；接口重定向不会自动跟随。</p>
+      <p>服务方如何处理、保存或删除收到的数据，由该服务方的条款和设置决定。请在发送前检查接收方及其隐私政策；本应用无法控制第三方的保存期限。公网模型接口要求 HTTPS，本机回环与局域网地址可使用 HTTP；接口重定向不会自动跟随。</p>
 
       <h3>保存、关闭与删除</h3>
       <p>在“通用与外观 → 翻译历史与截图”中，可以关闭翻译历史，也可以单独关闭历史截图缩略图。关闭只影响之后的保存，不会自动删除已有数据。</p>
@@ -337,6 +337,7 @@ macOS 版本和芯片型号：
       <h2>版本记录、手动更新、卸载与已知问题</h2>
       <h3>版本记录</h3>
       <ul>
+        <li><strong>1.0.1（Build 7 · 2026-12-20）</strong>：新手引导第 8 步与设置页新增 Apple 离线语言包真实下载与实时状态检测（中↔英/日/韩，系统设置兜底），并移除自动翻页与键盘箭头翻页；发送内容确认改为按服务商地址首次确认并记住同意，可在设置中重新要求确认，修改 Base URL 或删除配置后自动失效；补齐关于页与新手引导的中英文本地化。</li>
         <li><strong>1.0.0（Build 6 · 2026-12-20）</strong>：新增主设置侧栏底部版本号、通用设置底部“关于译界”区块及菜单栏“关于 SnapTranslate…”入口（附隐私说明、版本列表与反馈链接）；统一优化 HTTP 401（鉴权失败）与超时/常见网络错误的中文提示文案。</li>
         <li><strong>1.0.0（Build 5 · 2026-12-15）</strong>：修复流式翻译中途断流误报完成的问题，保留部分译文并提示重试；包含隐私发送确认、远程 HTTPS 限制、防重定向、历史与缩略图独立开关及清理重试、更改地址隔离旧密钥、录屏权限实时复核。</li>
       </ul>
@@ -364,14 +365,14 @@ defaults delete com.snaptranslate.app</code></pre>
     </section>
 
     <footer>
-      译界 SnapTranslate · 1.0.0 Build 6 正式发布页 · <a href="#feedback">问题反馈</a>
+      译界 SnapTranslate · 1.0.1 Build 7 正式发布页 · <a href="#feedback">问题反馈</a>
     </footer>
   </main>
 
   <script>
     (function () {
       var btn = document.getElementById("copy-hash-btn");
-      var hash = "a93b71fb5d445303550dbc39274ee5ecb42696dafd9d9f8a1a899fc945c0b256";
+      var hash = "1e8412c1f2e8fd8a5eb115c836933d1ea4d31a44f85db9e315072ecb6571b8e3";
       if (btn && navigator.clipboard) {
         btn.addEventListener("click", function () {
           navigator.clipboard.writeText(hash).then(function () {

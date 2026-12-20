@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T13:50:00Z",
+  "updated_at": "2026-12-20T15:18:50Z",
   "stable": {
-    "tag_name": "v1.0.0",
-    "version": "1.0.0",
-    "build": "6",
-    "name": "译界 SnapTranslate 1.0.0（Build 6）",
-    "html_url": "https://github.com/fjdaj0419/snaptranslate-releases/releases/tag/v1.0.0",
-    "download_url": "https://github.com/fjdaj0419/snaptranslate-releases/releases/download/v1.0.0/SnapTranslate-1.0.0-build6-arm64.dmg",
-    "sha256": "a93b71fb5d445303550dbc39274ee5ecb42696dafd9d9f8a1a899fc945c0b256",
-    "byte_size": 4222364,
+    "tag_name": "v1.0.1",
+    "version": "1.0.1",
+    "build": "7",
+    "name": "译界 SnapTranslate 1.0.1（Build 7）",
+    "html_url": "https://github.com/fjdaj0419/snaptranslate-releases/releases/tag/v1.0.1",
+    "download_url": "https://github.com/fjdaj0419/snaptranslate-releases/releases/download/v1.0.1/SnapTranslate-1.0.1-build7-arm64.dmg",
+    "sha256": "1e8412c1f2e8fd8a5eb115c836933d1ea4d31a44f85db9e315072ecb6571b8e3",
+    "byte_size": 4898185,
     "minimum_os_version": "15.0",
     "prerelease": false,
-    "notes": "当前 main 分支提交 c83a762 的正式发行包，包含 Build 6 新手引导、稳定性修复和全部 P1/P2 功能。"
+    "notes": "新手引导与设置页新增 Apple 离线语言包真实下载和状态检测；发送内容确认改为按服务地址首次确认并记住同意；补齐关于页与引导界面中英文本地化。"
   },
   "prerelease": null
 }
