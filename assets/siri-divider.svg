@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 12" width="100%" height="12" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="siriGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf7" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#38bdf7" stop-opacity="0.78"/>
+      <stop offset="38%" stop-color="#6366f2" stop-opacity="0.88"/>
+      <stop offset="56%" stop-color="#a854f7" stop-opacity="0.90"/>
+      <stop offset="74%" stop-color="#ed4799" stop-opacity="0.82"/>
+      <stop offset="88%" stop-color="#fa913d" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#fa913d" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softBlur" x="-5%" y="-100%" width="110%" height="300%">
+      <feGaussianBlur stdDeviation="2.4"/>
+    </filter>
+  </defs>
+  <rect x="20" y="4.5" width="1160" height="3" rx="1.5" fill="url(#siriGlow)" filter="url(#softBlur)" opacity="0.55"/>
+  <rect x="20" y="5.25" width="1160" height="1.5" rx="0.75" fill="url(#siriGlow)"/>
+</svg>
