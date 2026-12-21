@@ -10,8 +10,8 @@
     :root {
       color-scheme: light;
       --bg-canvas: #f4f6fc;
-      --bg-card: rgba(255, 255, 255, 0.62);
-      --bg-subtle: rgba(15, 23, 42, 0.045);
+      --bg-card: rgba(255, 255, 255, 0.56);
+      --bg-subtle: rgba(15, 23, 42, 0.042);
       --ink-primary: #10131c;
       --ink-secondary: #535c70;
       --ink-tertiary: #848ea3;
@@ -26,23 +26,6 @@
       --desktop-bg: linear-gradient(135deg, #e9f0fd 0%, #f3ebfc 50%, #fcefe8 100%);
       --ease-apple: cubic-bezier(0.22, 1, 0.36, 1);
     }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        color-scheme: dark;
-        --bg-canvas: #06080f;
-        --bg-card: rgba(20, 24, 36, 0.58);
-        --bg-subtle: rgba(255, 255, 255, 0.065);
-        --ink-primary: #f4f6fc;
-        --ink-secondary: #9ea9bf;
-        --ink-tertiary: #6a758c;
-        --border-soft: rgba(255, 255, 255, 0.11);
-        --hairline: rgba(255, 255, 255, 0.085);
-        --shadow-glass: 0 30px 76px -18px rgba(0, 0, 0, 0.72);
-        --accent: #7da8ff;
-        --desktop-bg: linear-gradient(135deg, #0e1426 0%, #19132b 52%, #201524 100%);
-      }
-    }
-
     *, *::before, *::after { box-sizing: border-box; }
     html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
     body {
