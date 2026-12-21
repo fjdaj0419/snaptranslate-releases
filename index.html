@@ -1899,6 +1899,30 @@
       *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
       [data-reveal] { opacity: 1; transform: none; }
     }
+
+    /* Hero 底部滚动提示 */
+    .hero-scroll-hint {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 34px;
+      font-size: 13px;
+      letter-spacing: 0.04em;
+      color: var(--ink-tertiary);
+    }
+    .hero-scroll-hint .siri-orb { opacity: 0.9; }
+    .hero-scroll-hint .hero-scroll-label { font-weight: 500; }
+    .hero-scroll-hint .hero-scroll-arrow {
+      display: inline-flex;
+      font-size: 15px;
+      line-height: 1;
+      animation: hint-bob 1.8s ease-in-out infinite;
+    }
+    @keyframes hint-bob {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(4px); }
+    }
   </style>
 </head>
 <body>
@@ -2051,6 +2075,13 @@
                 </div>
               </div>
             </div>
+          </div>
+
+          <!-- 下拉查看更多细节 -->
+          <div class="hero-scroll-hint" data-reveal style="--reveal-delay:280ms;">
+            <span class="siri-orb" style="--orb-size:8px;"></span>
+            <span class="hero-scroll-label" data-i18n="hero_scroll_hint">下拉查看更多细节</span>
+            <span class="hero-scroll-arrow" aria-hidden="true">↓</span>
           </div>
         </div>
       </section>
@@ -2756,6 +2787,7 @@
           hero_sub: '轻盈悬浮于屏幕之上的液态玻璃截屏翻译，让阅读与理解自然流动。',
           hero_dl: '下载 Mac 版',
           hero_demo: '体验演示',
+          hero_scroll_hint: '下拉查看更多细节',
           sat_capture: '框选即译',
           sat_engine: '虹彩 AI · 冰蓝离线',
           sat_vision: '看图直译',
@@ -2832,6 +2864,7 @@
           hero_sub: 'Liquid glass screen translation floating effortlessly over macOS — stay immersed without breaking flow.',
           hero_dl: 'Download for Mac',
           hero_demo: 'Live Demo',
+          hero_scroll_hint: 'Scroll down for more details',
           sat_capture: 'Snap & Read',
           sat_engine: 'Iridescent AI · Icy Offline',
           sat_vision: 'Vision Translate',
